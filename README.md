@@ -1,5 +1,6 @@
-# Bruno dos Santos Moreira
-**Estudante de Ciência da Computação (UFES) • Desenvolvedor Full-Stack & Engenharia de Software**
+<div align="center">
+  <img src="./assets/banner.svg" alt="Bruno dos Santos Moreira - Full-Stack & Engenharia de Software" width="100%" />
+</div>
 
 ---
 
@@ -44,7 +45,10 @@ Graduando em Ciência da Computação na UFES (conclusão em dez/2027), com foco
       <p><code>JavaScript ES6+</code> <code>Node.js</code> <code>REST APIs</code> <code>Tailwind CSS</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://cardapio-online-tau-ruby.vercel.app">Cardápio Digital & Gestão de Pedidos</a> <sub>(Live Demo)</sub></h4>
+      <h4>
+        <a href="./projects/cardapio-digital.md">Cardápio Digital & Gestão de Pedidos</a>
+        <sub>(<a href="https://cardapio-online-tau-ruby.vercel.app">Live Demo</a>)</sub>
+      </h4>
       <p>Solução comercial mobile-first (92/100 PageSpeed) com catálogo via Sanity CMS, persistência na Google Sheets API para custo zero de servidor e alertas em tempo real via webhooks HTTP.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Sanity CMS</code> <code>Google Sheets API</code></p>
     </td>
