@@ -40,9 +40,9 @@ Graduando em Ciência da Computação na UFES (conclusão em dez/2027), com foco
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://addons.mozilla.org/en-US/firefox/addon/promptgen/">PromptGen — Extensão Oficial Firefox</a></h4>
-      <p>Extensão publicada na loja Mozilla Add-ons que estrutura prompts (Co-Star e P.R.O.M.P.T.) integrada às APIs Groq, OpenAI e Gemini sob arquitetura BYOK (<i>Bring Your Own Key</i>).</p>
-      <p><code>JavaScript ES6+</code> <code>Node.js</code> <code>REST APIs</code> <code>Tailwind CSS</code></p>
+      <h4><a href="./projects/crm-comercial.md">CRM Comercial & Pipeline de Qualificação de Leads</a></h4>
+      <p>Ferramenta interna com motor de <i>parsing</i> e validação de CSV em TypeScript que reduziu em até 30 min a triagem por lote, estruturada com Kanban operacional, Firebase e testes automatizados.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Firebase</code> <code>Testes Automatizados</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>
@@ -55,7 +55,7 @@ Graduando em Ciência da Computação na UFES (conclusão em dez/2027), com foco
   </tr>
 </table>
 
-> **Projetos Corporativos Privados:** Além dos repositórios abertos acima, desenvolvi mais de 10 soluções comerciais em produção como freelancer (até 98/100 no PageSpeed Insights) e um **CRM Comercial & Pipeline de Qualificação de Leads** (React, TypeScript, Firebase e testes automatizados) que reduziu em até 30 minutos a triagem manual por lote de CSV.
+> **Outros Projetos & Entregas:** Desenvolvi a extensão oficial para Firefox **[PromptGen](https://addons.mozilla.org/en-US/firefox/addon/promptgen/)** (JavaScript ES6+, Node.js, APIs Groq/OpenAI/Gemini sob arquitetura BYOK) publicada na loja Mozilla Add-ons, além de mais de 10 aplicações web comerciais em produção como freelancer (atingindo até 98/100 no PageSpeed Insights).
 
 ---
 
